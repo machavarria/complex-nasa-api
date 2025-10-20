@@ -3,6 +3,8 @@
 ### Description
 Launch into finding the location of several NASA facilities and see what the current weather is for that location.
 
+![](img/nasa-facility-api-screenshot.png)
+
 ### Tech Used:
 
 - HTML
